@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tap In</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <section class="stage" id="stage" data-scene="start" aria-label="Tap In football penalty game">
+      <canvas id="game-canvas" width="1280" height="720" aria-label="Tap In game canvas"></canvas>
+
+      <div class="overlay intro" id="intro-screen">
+        <p class="kicker">Arcade Penalty Mini Game</p>
+        <h1>Tap In</h1>
+        <p class="subtitle">Tap to shoot! Can you score against the fast-moving goalkeeper?</p>
+        <button id="play-button" class="cta" type="button">PLAY NOW</button>
+      </div>
+
+      <div class="top-ui">
+        <div id="result-banner" class="result-banner" aria-live="polite"></div>
+        <p id="tap-hint" class="tap-hint">Tap anywhere to shoot</p>
+      </div>
+
+      <div class="overlay replay" id="replay-screen" aria-live="polite">
+        <div class="replay-card">
+          <p class="replay-kicker">Match Ended</p>
+          <h2 id="replay-title">Goalkeeper Wins</h2>
+          <p id="replay-text" class="replay-text">Three saves and the run is over. Step up for another round.</p>
+          <button id="replay-button" class="cta replay-cta" type="button">PLAY AGAIN</button>
+        </div>
+      </div>
+
+      <div class="scorebar" aria-label="Score bar">
+        <div class="score-chip">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score-chip">
+          <span>High Score</span>
+          <strong id="high-score">12</strong>
+        </div>
+        <div class="score-chip">
+          <span>Misses</span>
+          <strong id="misses">0/3</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
